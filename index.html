@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wheely020 | Motorrijschool, Theorie &amp; Verkoop in Amsterdam</title>
+<meta name="description" content="Wheely020 is dé motorrijschool van Amsterdam. Rijlessen voor A1, A2 &amp; A, theoriecursus en verkoop van occasions. Persoonlijke begeleiding door instructeur Daban.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-[var(--ink)] antialiased">
+
+  <!-- Navbar -->
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between py-4">
+        <a href="index.html" class="flex flex-col leading-none group">
+          <span class="font-display font-extrabold text-2xl tracking-tight">
+            <img src="assets/img/logo.png" alt="Wheely020" class="logo-img">
+          </span>
+          <span class="hidden sm:block text-[10px] tracking-[0.35em] text-[var(--muted)] uppercase mt-0.5">Lessen · Theorie · Verkoop</span>
+        </a>
+
+        <div class="hidden lg:flex items-center gap-8 font-display text-sm font-medium">
+          <a href="index.html" class="nav-link active">Home</a>
+          <a href="lessen.html" class="nav-link">Rijlessen</a>
+          <a href="theorie.html" class="nav-link">Theorie</a>
+          <a href="https://www.wheely020occasions.nl" target="_blank" rel="noopener" class="nav-link">Verkoop</a>
+          <a href="over-ons.html" class="nav-link">Over Ons</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </div>
+
+        <div class="hidden lg:flex items-center gap-4">
+          <a href="tel:+31684020278" class="text-sm text-[var(--muted)] hover:text-white transition-colors">+31 6 84020278</a>
+          <a href="contact.html" class="btn btn-primary text-sm">Boek een les</a>
+        </div>
+
+        <button id="menu-btn" class="lg:hidden hamburger flex flex-col gap-1.5 p-2" aria-label="Menu openen" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="lg:hidden border-t border-[var(--line)]">
+      <div class="px-4 sm:px-6 py-4 flex flex-col gap-1 bg-[rgba(10,11,14,0.95)] backdrop-blur font-display text-base">
+        <a href="index.html" class="nav-link py-2 active">Home</a>
+        <a href="lessen.html" class="nav-link py-2">Rijlessen</a>
+        <a href="theorie.html" class="nav-link py-2">Theorie</a>
+        <a href="https://www.wheely020occasions.nl" target="_blank" rel="noopener" class="nav-link py-2">Verkoop</a>
+        <a href="over-ons.html" class="nav-link py-2">Over Ons</a>
+        <a href="contact.html" class="nav-link py-2">Contact</a>
+        <a href="contact.html" class="btn btn-primary text-sm mt-3 justify-center">Boek een les</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative min-h-[100svh] flex items-center overflow-hidden">
+    <div class="absolute inset-0">
+      <img src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?auto=format&fit=crop&w=1920&q=80"
+           alt="Rode sportmotor in een donkere garage"
+           class="w-full h-full object-cover"
+           fetchpriority="high">
+      <div class="absolute inset-0 bg-gradient-to-b from-[rgba(10,11,14,0.7)] via-[rgba(10,11,14,0.75)] to-[var(--ink)]"></div>
+      <div class="absolute inset-0 bg-gradient-to-r from-[var(--ink)] via-transparent to-transparent"></div>
+      <div class="grain"></div>
+    </div>
+
+    <!-- Glows -->
+    <div class="glow w-[36rem] h-[36rem] bg-[rgba(226,41,59,0.2)] -top-40 -right-40"></div>
+    <div class="glow w-[28rem] h-[28rem] bg-[rgba(59,130,246,0.15)] bottom-0 -left-32"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-32 pb-24 w-full">
+      <div class="max-w-3xl">
+        <div data-reveal class="inline-flex items-center gap-2 rounded-full border border-[var(--line)] bg-white/5 backdrop-blur px-4 py-1.5 text-xs font-display tracking-widest uppercase text-[var(--muted)] mb-6">
+          <span class="w-2 h-2 rounded-full bg-[var(--red)] pulse"></span>
+          Motorrijschool Amsterdam
+        </div>
+
+        <h1 data-reveal style="--reveal-delay:80ms" class="font-display font-extrabold text-5xl sm:text-6xl lg:text-7xl leading-[1.05] tracking-tight">
+          Leer rijden.<br>
+          <span class="text-gradient">Voel de vrijheid.</span>
+        </h1>
+
+        <p data-reveal style="--reveal-delay:160ms" class="mt-6 text-lg sm:text-xl text-[var(--muted)] max-w-xl leading-relaxed">
+          Wheely020 begeleidt je persoonlijk naar je motorrijbewijs A1, A2 of A, met moderne motoren,
+          flexibele planning en een ervaren instructeur die jouw tempo respecteert.
+        </p>
+
+        <div data-reveal style="--reveal-delay:240ms" class="mt-10 flex flex-wrap items-center gap-4">
+          <a href="lessen.html#pakketten" class="btn btn-primary">
+            Bekijk pakketten &amp; tarieven
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <a href="contact.html" class="btn btn-outline">Plan een proefles</a>
+        </div>
+
+        <!-- Floating license badges -->
+        <div data-reveal style="--reveal-delay:320ms" class="mt-14 flex flex-wrap gap-4">
+          <div class="float card px-5 py-3 flex items-center gap-3">
+            <span class="font-display font-extrabold text-lg text-[var(--blue)]">A1</span>
+            <span class="text-xs text-[var(--muted)] leading-tight">Vanaf<br>18 jaar</span>
+          </div>
+          <div class="float-slow card px-5 py-3 flex items-center gap-3">
+            <span class="font-display font-extrabold text-lg text-[var(--red)]">A2</span>
+            <span class="text-xs text-[var(--muted)] leading-tight">Vanaf<br>20 jaar</span>
+          </div>
+          <div class="float card px-5 py-3 flex items-center gap-3" style="animation-delay:1.4s">
+            <span class="font-display font-extrabold text-lg">A</span>
+            <span class="text-xs text-[var(--muted)] leading-tight">Onbeperkt<br>vermogen</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <a href="#diensten" aria-label="Scroll naar beneden" class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 hidden sm:flex flex-col items-center gap-2 text-[var(--muted)] hover:text-white transition-colors">
+      <span class="text-[10px] tracking-[0.3em] uppercase font-display">Scroll</span>
+      <span class="w-px h-10 bg-gradient-to-b from-white/60 to-transparent"></span>
+    </a>
+  </section>
+
+  <!-- Stats bar -->
+  <section class="relative border-y border-[var(--line)] bg-[rgba(19,22,28,0.4)]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+      <div data-reveal>
+        <div class="font-display font-extrabold text-3xl sm:text-4xl text-white"><span data-counter="11">0</span>+</div>
+        <p class="mt-1 text-xs sm:text-sm text-[var(--muted)] uppercase tracking-widest">Jaar ervaring</p>
+      </div>
+      <div data-reveal style="--reveal-delay:80ms">
+        <div class="font-display font-extrabold text-3xl sm:text-4xl text-white"><span data-counter="3">0</span></div>
+        <p class="mt-1 text-xs sm:text-sm text-[var(--muted)] uppercase tracking-widest">Rijbewijscategorieën</p>
+      </div>
+      <div data-reveal style="--reveal-delay:160ms">
+        <div class="font-display font-extrabold text-3xl sm:text-4xl text-white"><span data-counter="90">0</span> min</div>
+        <p class="mt-1 text-xs sm:text-sm text-[var(--muted)] uppercase tracking-widest">Per rijles</p>
+      </div>
+      <div data-reveal style="--reveal-delay:240ms">
+        <div class="font-display font-extrabold text-3xl sm:text-4xl text-white"><span data-counter="4.9">0</span>/5</div>
+        <p class="mt-1 text-xs sm:text-sm text-[var(--muted)] uppercase tracking-widest">Leerling beoordeling</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Diensten -->
+  <section id="diensten" class="relative py-24 sm:py-32">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <p data-reveal class="font-display text-sm tracking-[0.3em] uppercase text-[var(--red)] font-semibold">Onze diensten</p>
+        <h2 data-reveal style="--reveal-delay:80ms" class="mt-3 font-display font-extrabold text-4xl sm:text-5xl tracking-tight">
+          Alles voor de motorrijder
+        </h2>
+        <p data-reveal style="--reveal-delay:140ms" class="mt-4 text-[var(--muted)] text-lg leading-relaxed">
+          Of je nu je rijbewijs wilt halen, je theorie wilt slagen of toe bent aan een (volgende) motor:
+          bij Wheely020 zit je goed.
+        </p>
+      </div>
+
+      <div class="mt-14 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Lessen -->
+        <a href="lessen.html" data-reveal class="card group p-8 flex flex-col">
+          <div class="w-14 h-14 rounded-xl bg-[rgba(226,41,59,0.1)] border border-[rgba(226,41,59,0.3)] flex items-center justify-center text-[var(--red)] mb-6 group-hover:scale-110 transition-transform">
+            <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14M6 17l1.5-7h9L18 17M9 10V7a3 3 0 0 1 3-3v0a3 3 0 0 1 3 3v3"/><circle cx="6.5" cy="17.5" r="2"/><circle cx="17.5" cy="17.5" r="2"/></svg>
+          </div>
+          <h3 class="font-display font-bold text-2xl">Rijlessen</h3>
+          <p class="mt-3 text-[var(--muted)] leading-relaxed flex-1">
+            Praktijklessen voor A1, A2 &amp; A op schakel of automaat. Inclusief AVB- en AVD-examen
+            en motorkleding in bruikleen.
+          </p>
+          <span class="mt-6 inline-flex items-center gap-2 font-display font-semibold text-sm text-[var(--blue)] group-hover:gap-3 transition-all">
+            Bekijk pakketten
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </span>
+        </a>
+
+        <!-- Theorie -->
+        <a href="theorie.html" data-reveal style="--reveal-delay:80ms" class="card group p-8 flex flex-col">
+          <div class="w-14 h-14 rounded-xl bg-[rgba(59,130,246,0.1)] border border-[rgba(59,130,246,0.3)] flex items-center justify-center text-[var(--blue)] mb-6 group-hover:scale-110 transition-transform">
+            <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>
+          </div>
+          <h3 class="font-display font-bold text-2xl">Theoriecursus</h3>
+          <p class="mt-3 text-[var(--muted)] leading-relaxed flex-1">
+            Complete voorbereiding op het CBR-theorie-examen voor &euro;99, met oefenexamens,
+            lesmateriaal en persoonlijke uitleg van Daban.
+          </p>
+          <span class="mt-6 inline-flex items-center gap-2 font-display font-semibold text-sm text-[var(--blue)] group-hover:gap-3 transition-all">
+            Bekijk theoriecursus
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </span>
+        </a>
+
+        <!-- Verkoop -->
+        <a href="https://www.wheely020occasions.nl" target="_blank" rel="noopener" data-reveal style="--reveal-delay:160ms" class="card group p-8 flex flex-col">
+          <div class="w-14 h-14 rounded-xl bg-white/5 border border-white/15 flex items-center justify-center text-white mb-6 group-hover:scale-110 transition-transform">
+            <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          </div>
+          <h3 class="font-display font-bold text-2xl">Motorverkoop</h3>
+          <p class="mt-3 text-[var(--muted)] leading-relaxed flex-1">
+            Op zoek naar je eerste of volgende motor? Bekijk het aanbod occasions op
+            Wheely020 Occasions, met eerlijk advies over het juiste model voor jou.
+          </p>
+          <span class="mt-6 inline-flex items-center gap-2 font-display font-semibold text-sm text-[var(--blue)] group-hover:gap-3 transition-all">
+            Bekijk aanbod
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Waarom Wheely020 -->
+  <section class="relative py-24 sm:py-32 bg-[rgba(19,22,28,0.3)] border-y border-[var(--line)]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-16 items-center">
+      <div data-reveal="left">
+        <p class="font-display text-sm tracking-[0.3em] uppercase text-[var(--red)] font-semibold">Waarom Wheely020</p>
+        <h2 class="mt-3 font-display font-extrabold text-4xl sm:text-5xl tracking-tight">
+          Persoonlijke begeleiding,<br> zonder gedoe.
+        </h2>
+        <p class="mt-5 text-[var(--muted)] text-lg leading-relaxed">
+          Geen anonieme rijschool, maar één vaste instructeur die je traint, motiveert en
+          voorbereidt op jouw examen, in het tempo dat bij jou past.
+        </p>
+
+        <div class="mt-10 grid sm:grid-cols-2 gap-x-8 gap-y-6">
+          <div class="flex gap-4">
+            <div class="w-10 h-10 shrink-0 rounded-lg bg-[rgba(226,41,59,0.1)] border border-[rgba(226,41,59,0.3)] flex items-center justify-center text-[var(--red)]">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM12 14a7 7 0 0 0-7 7h14a7 7 0 0 0-7-7Z"/></svg>
+            </div>
+            <div>
+              <h3 class="font-display font-semibold text-lg">Vaste instructeur</h3>
+              <p class="mt-1 text-sm text-[var(--muted)] leading-relaxed">Elke les met dezelfde ervaren instructeur, Daban.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-10 h-10 shrink-0 rounded-lg bg-[rgba(59,130,246,0.1)] border border-[rgba(59,130,246,0.3)] flex items-center justify-center text-[var(--blue)]">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v4l3 3M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg>
+            </div>
+            <div>
+              <h3 class="font-display font-semibold text-lg">Flexibele planning</h3>
+              <p class="mt-1 text-sm text-[var(--muted)] leading-relaxed">Lessen inplannen op tijden die bij jouw schema passen.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-10 h-10 shrink-0 rounded-lg bg-white/5 border border-white/15 flex items-center justify-center text-white">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.4 7.5 12 3 3.6 7.5 12 12l8.4-4.5ZM3.6 7.5v9L12 21l8.4-4.5v-9M12 12v9"/></svg>
+            </div>
+            <div>
+              <h3 class="font-display font-semibold text-lg">Motorkleding inbegrepen</h3>
+              <p class="mt-1 text-sm text-[var(--muted)] leading-relaxed">Helm en kleding in bruikleen bij elk lespakket.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-10 h-10 shrink-0 rounded-lg bg-[rgba(226,41,59,0.1)] border border-[rgba(226,41,59,0.3)] flex items-center justify-center text-[var(--red)]">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 12 2 2 4-4M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg>
+            </div>
+            <div>
+              <h3 class="font-display font-semibold text-lg">Examenklaar</h3>
+              <p class="mt-1 text-sm text-[var(--muted)] leading-relaxed">AVB- en AVD-examen zit standaard in elk pakket.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div data-reveal="right" class="relative">
+        <div class="aspect-[4/5] rounded-2xl overflow-hidden border border-[var(--line)] relative">
+          <img src="https://images.unsplash.com/photo-1609630875171-b1321377ee65?auto=format&fit=crop&w=1000&q=80"
+               alt="Sportmotor klaar voor de rijles" loading="lazy" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-[rgba(10,11,14,0.7)] via-transparent to-transparent"></div>
+        </div>
+        <div class="absolute -bottom-6 -left-6 card p-5 max-w-[14rem] hidden sm:block float-slow">
+          <p class="font-display font-extrabold text-3xl text-[var(--blue)]">A1 &amp; A2</p>
+          <p class="text-sm text-[var(--muted)] mt-1">Ook lesgeven op de automaat</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing teaser -->
+  <section class="relative py-24 sm:py-32">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto">
+        <p data-reveal class="font-display text-sm tracking-[0.3em] uppercase text-[var(--red)] font-semibold">Tarieven</p>
+        <h2 data-reveal style="--reveal-delay:80ms" class="mt-3 font-display font-extrabold text-4xl sm:text-5xl tracking-tight">
+          Transparante pakketprijzen
+        </h2>
+        <p data-reveal style="--reveal-delay:140ms" class="mt-4 text-[var(--muted)] text-lg leading-relaxed">
+          Kies voor schakel of automaat. Elk pakket bevat lessen van 90 minuten,
+          AVB- en AVD-examen en motorkleding in bruikleen.
+        </p>
+      </div>
+
+      <div class="mt-14 grid sm:grid-cols-2 gap-6 max-w-3xl mx-auto">
+        <div data-reveal class="card p-8 text-center">
+          <p class="font-display text-xs tracking-[0.3em] uppercase text-[var(--muted)]">Schakel motor</p>
+          <p class="font-display font-extrabold text-5xl mt-3">&euro;1.300</p>
+          <p class="text-sm text-[var(--muted)] mt-1">Pakket B · 15 x 90 min</p>
+          <p class="text-xs text-[var(--muted)] mt-4">A1, A2 &amp; A</p>
+        </div>
+        <div data-reveal style="--reveal-delay:80ms" class="card card-pop p-8 text-center relative">
+          <span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-[var(--red)] text-white text-[10px] font-display font-bold tracking-widest uppercase px-3 py-1 rounded-full">Meest gekozen</span>
+          <p class="font-display text-xs tracking-[0.3em] uppercase text-[var(--muted)]">Automaat motor</p>
+          <p class="font-display font-extrabold text-5xl mt-3">&euro;1.300</p>
+          <p class="text-sm text-[var(--muted)] mt-1">Pakket B · 10 x 90 min</p>
+          <p class="text-xs text-[var(--muted)] mt-4">A1 &amp; A2</p>
+        </div>
+      </div>
+
+      <div data-reveal style="--reveal-delay:160ms" class="mt-10 text-center">
+        <a href="lessen.html#pakketten" class="btn btn-outline">
+          Alle pakketten &amp; prijzen bekijken
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Instructeur spotlight -->
+  <section class="relative py-24 sm:py-32 bg-[rgba(19,22,28,0.3)] border-y border-[var(--line)] overflow-hidden">
+    <div class="glow w-[30rem] h-[30rem] bg-[rgba(226,41,59,0.1)] top-1/2 -translate-y-1/2 right-0"></div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-16 items-center">
+      <div data-reveal="left" class="order-2 lg:order-1 relative">
+        <div class="aspect-square max-w-md mx-auto lg:mx-0 rounded-2xl overflow-hidden border border-[var(--line)]">
+          <img src="https://images.unsplash.com/photo-1622185135505-2d795003994a?auto=format&fit=crop&w=900&q=80"
+               alt="Instructeur Daban met motor" loading="lazy" class="w-full h-full object-cover">
+        </div>
+      </div>
+      <div data-reveal="right" class="order-1 lg:order-2">
+        <p class="font-display text-sm tracking-[0.3em] uppercase text-[var(--red)] font-semibold">Jouw instructeur</p>
+        <h2 class="mt-3 font-display font-extrabold text-4xl sm:text-5xl tracking-tight">Daban</h2>
+        <p class="mt-5 text-[var(--muted)] text-lg leading-relaxed">
+          Daban is de gediplomeerde rijinstructeur achter Wheely020. Met geduld, humor en oog voor detail
+          haalt hij het beste uit elke leerling, van complete beginner tot iemand die opschaalt naar een zwaardere motor.
+        </p>
+        <p class="mt-4 text-[var(--muted)] leading-relaxed">
+          Hij geeft les op zowel schakel- als automaatmotoren en bereidt je stap voor stap voor op het AVB-
+          en AVD-examen, met praktische tips die je écht onthoudt.
+        </p>
+        <a href="over-ons.html" class="mt-8 inline-flex btn btn-outline">Lees meer over Wheely020</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="relative py-24 sm:py-32">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto">
+        <p data-reveal class="font-display text-sm tracking-[0.3em] uppercase text-[var(--red)] font-semibold">Ervaringen</p>
+        <h2 data-reveal style="--reveal-delay:80ms" class="mt-3 font-display font-extrabold text-4xl sm:text-5xl tracking-tight">
+          Wat leerlingen zeggen
+        </h2>
+      </div>
+
+      <div class="mt-14 grid md:grid-cols-3 gap-6">
+        <div data-reveal class="card p-8">
+          <div class="flex gap-1 text-[var(--red)] mb-4">
+            <svg class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"/></svg>
+            <svg class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"/></svg>
+            <svg class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"/></svg>
+            <svg class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"/></svg>
+            <svg class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"/></svg>
+          </div>
+          <p class="text-[var(--muted)] leading-relaxed">
+            "Super rustige uitleg en altijd op tijd. Door Daban's begeleiding ben ik in één keer
+            geslaagd voor mijn A2."
+          </p>
+          <p class="mt-6 font-display font-semibold">Youssef</p>
+        </div>
+        <div data-reveal style="--reveal-delay:80ms" class="card p-8">
+          <div class="flex gap-1 text-[var(--red)] mb-4">
+            <svg class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"/></svg>
+            <svg class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"/></svg>
+            <svg class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"/></svg>
+            <svg class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"/></svg>
+            <svg class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"/></svg>
+          </div>
+          <p class="text-[var(--muted)] leading-relaxed">
+            "Fijne motoren, nette kleding erbij en duidelijke planning via WhatsApp.
+            Voelt heel persoonlijk, niet als een grote rijschool."
+          </p>
+          <p class="mt-6 font-display font-semibold">Sanne</p>
+        </div>
+        <div data-reveal style="--reveal-delay:160ms" class="card p-8">
+          <div class="flex gap-1 text-[var(--red)] mb-4">
+            <svg class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"/></svg>
+            <svg class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"/></svg>
+            <svg class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"/></svg>
+            <svg class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"/></svg>
+            <svg class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"/></svg>
+          </div>
+          <p class="text-[var(--muted)] leading-relaxed">
+            "Ik wist niets over motoren toen ik begon. Nu rijd ik met vertrouwen door Amsterdam.
+            Aanrader voor iedereen die rustig wil leren."
+          </p>
+          <p class="mt-6 font-display font-semibold">Mark</p>
+        </div>
+      </div>
+
+      <!-- Social strip -->
+      <div data-reveal style="--reveal-delay:200ms" class="mt-14 card p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="font-display font-semibold text-center sm:text-left">Volg Wheely020 voor ritjes, tips en nieuwe motoren</p>
+        <div class="flex gap-3">
+          <a href="https://www.instagram.com/wheely020/" target="_blank" rel="noopener" class="btn btn-ghost text-sm" aria-label="Instagram">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            Instagram
+          </a>
+          <a href="https://www.tiktok.com/@wheely020" target="_blank" rel="noopener" class="btn btn-ghost text-sm" aria-label="TikTok">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.82A4.28 4.28 0 0 1 16 4h-3.18v13.5a2.62 2.62 0 1 1-2.62-2.62c.27 0 .53.04.78.12V11.8a6 6 0 1 0 5.02 5.92V9.4a7.27 7.27 0 0 0 4.18 1.31V7.5a4.28 4.28 0 0 1-3.58-1.68Z"/></svg>
+            TikTok
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TikTok -->
+  <section class="relative py-20 sm:py-24 border-t border-[var(--line)]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto">
+        <p data-reveal class="font-display text-sm tracking-[0.3em] uppercase text-[var(--red)] font-semibold">TikTok</p>
+        <h2 data-reveal style="--reveal-delay:80ms" class="mt-3 font-display font-extrabold text-4xl sm:text-5xl tracking-tight">
+          Onze nieuwste video's
+        </h2>
+        <p data-reveal style="--reveal-delay:140ms" class="mt-4 text-[var(--muted)] text-lg leading-relaxed">
+          Ritjes, lesmomenten en nieuwe motoren. Altijd de meest recente TikToks van Wheely020.
+        </p>
+      </div>
+      <div data-reveal style="--reveal-delay:200ms" class="mt-12 flex justify-center">
+        <div class="rounded-2xl overflow-hidden border border-[var(--line)] w-full max-w-[780px]">
+          <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@wheely020" data-unique-id="wheely020" data-embed-type="creator" style="max-width:780px; min-width:288px; margin:0;">
+            <section>
+              <a target="_blank" rel="noopener" href="https://www.tiktok.com/@wheely020">@wheely020</a>
+            </section>
+          </blockquote>
+        </div>
+      </div>
+      <script async src="https://www.tiktok.com/embed.js"></script>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="relative py-24 sm:py-32 overflow-hidden">
+    <div class="absolute inset-0">
+      <img src="https://images.unsplash.com/photo-1591637333184-19aa84b3e01f?auto=format&fit=crop&w=1920&q=80"
+           alt="" loading="lazy" class="w-full h-full object-cover">
+      <div class="absolute inset-0 bg-[rgba(10,11,14,0.85)]"></div>
+    </div>
+    <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 data-reveal class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl tracking-tight">
+        Klaar om te starten met rijden?
+      </h2>
+      <p data-reveal style="--reveal-delay:80ms" class="mt-5 text-[var(--muted)] text-lg max-w-xl mx-auto leading-relaxed">
+        Plan vrijblijvend een proefles of stel je vraag. Daban reageert snel via telefoon, mail of social media.
+      </p>
+      <div data-reveal style="--reveal-delay:160ms" class="mt-10 flex flex-wrap justify-center gap-4">
+        <a href="contact.html" class="btn btn-primary">Neem contact op</a>
+        <a href="tel:+31684020278" class="btn btn-outline">Bel +31 6 84020278</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-[var(--line)] bg-[rgba(19,22,28,0.4)]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+      <div>
+        <span class="font-display font-extrabold text-2xl tracking-tight">
+          <img src="assets/img/logo.png" alt="Wheely020" class="logo-img">
+        </span>
+        <p class="mt-4 text-sm text-[var(--muted)] leading-relaxed max-w-xs">
+          Motorrijschool in Amsterdam. Rijlessen, theoriecursus en verkoop van occasions: alles onder één dak.
+        </p>
+        <div class="mt-5 flex gap-3">
+          <a href="https://www.instagram.com/wheely020/" target="_blank" rel="noopener" class="w-9 h-9 rounded-lg border border-[var(--line)] flex items-center justify-center hover:border-[var(--red)] hover:text-[var(--red)] transition-colors" aria-label="Instagram">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="https://www.tiktok.com/@wheely020" target="_blank" rel="noopener" class="w-9 h-9 rounded-lg border border-[var(--line)] flex items-center justify-center hover:border-[var(--red)] hover:text-[var(--red)] transition-colors" aria-label="TikTok">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.82A4.28 4.28 0 0 1 16 4h-3.18v13.5a2.62 2.62 0 1 1-2.62-2.62c.27 0 .53.04.78.12V11.8a6 6 0 1 0 5.02 5.92V9.4a7.27 7.27 0 0 0 4.18 1.31V7.5a4.28 4.28 0 0 1-3.58-1.68Z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="font-display font-semibold text-sm tracking-widest uppercase text-[var(--muted)]">Navigatie</h3>
+        <ul class="mt-4 space-y-3 text-sm">
+          <li><a href="index.html" class="hover:text-[var(--red)] transition-colors">Home</a></li>
+          <li><a href="lessen.html" class="hover:text-[var(--red)] transition-colors">Rijlessen</a></li>
+          <li><a href="theorie.html" class="hover:text-[var(--red)] transition-colors">Theorie</a></li>
+          <li><a href="https://www.wheely020occasions.nl" target="_blank" rel="noopener" class="hover:text-[var(--red)] transition-colors">Verkoop</a></li>
+          <li><a href="over-ons.html" class="hover:text-[var(--red)] transition-colors">Over Ons</a></li>
+          <li><a href="contact.html" class="hover:text-[var(--red)] transition-colors">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="font-display font-semibold text-sm tracking-widest uppercase text-[var(--muted)]">Diensten</h3>
+        <ul class="mt-4 space-y-3 text-sm text-[var(--muted)]">
+          <li>Rijlessen A1, A2 &amp; A</li>
+          <li>Schakel &amp; automaat</li>
+          <li>Theoriecursus</li>
+          <li>Motorverkoop</li>
+          <li>AVB &amp; AVD examen</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="font-display font-semibold text-sm tracking-widest uppercase text-[var(--muted)]">Contact</h3>
+        <ul class="mt-4 space-y-3 text-sm">
+          <li class="flex items-start gap-3">
+            <svg class="w-4 h-4 mt-0.5 shrink-0 text-[var(--red)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.36 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+            <a href="tel:+31684020278" class="hover:text-[var(--red)] transition-colors">+31 6 84020278</a>
+          </li>
+          <li class="flex items-start gap-3">
+            <svg class="w-4 h-4 mt-0.5 shrink-0 text-[var(--red)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z" stroke="none"/><path d="M22 6 12 13 2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+            <a href="mailto:info@wheely020.nl" class="hover:text-[var(--red)] transition-colors">info@wheely020.nl</a>
+          </li>
+          <li class="flex items-start gap-3">
+            <svg class="w-4 h-4 mt-0.5 shrink-0 text-[var(--red)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span class="text-[var(--muted)]">Pietercalandlaan 471<br>Amsterdam</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="border-t border-[var(--line)]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[var(--muted)]">
+        <p>&copy; <span data-year></span> Wheely020. Alle rechten voorbehouden.</p>
+        <p>Lessen · Theorie · Verkoop · Amsterdam</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="back-to-top" aria-label="Naar boven" class="fixed bottom-6 right-6 z-40 w-11 h-11 rounded-full bg-[var(--red)] text-white flex items-center justify-center shadow-lg hover:bg-[#ff2f44] transition-colors">
+    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
