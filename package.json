@@ -1,0 +1,14 @@
+{
+  "name": "wheely020",
+  "version": "1.0.0",
+  "description": "Wheely020 - Motorrijschool Amsterdam website",
+  "scripts": {
+    "test": "echo \"No tests specified\""
+  },
+  "keywords": ["motorrijschool", "amsterdam", "rijlessen"],
+  "author": "Wheely020",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}
